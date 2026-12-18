@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Yusuf Simsir's geospatial portfolio: GIS, remote sensing, mobility, 3D city models and spatial data workflows.">
+  <title>Yusuf Şimşir — Geospatial Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="script.js?v=2" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Yusuf Şimşir, home">Yusuf Şimşir<span>.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#work">Selected work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-note" href="#contact">Munich, Germany <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero page-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> Application engineer / geospatial data</p>
+        <h1 id="hero-title">Making sense<br>of <em>where</em> we are.</h1>
+        <p class="hero-summary">I work across geospatial platforms, spatial data and 3D analysis, turning complex information into tools people can use.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">Explore projects <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#project-firefighting">Watch project footage <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta"><span>GIS / 3D / EARTH OBSERVATION</span><span>48°08' N &nbsp; 11°34' E</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-topline"><span>FIELD RECORD / 01</span><span>LO D3 / MUNICH</span></div>
+        <a class="video-cover" href="#project-firefighting" aria-label="View firefighting ladder placement project video">
+          <img src="registration.png" alt="Mobile LiDAR point cloud aligned with a semantic road-space model">
+          <span class="cover-crosshair" aria-hidden="true">+</span>
+          <span class="cover-label"><span class="play-icon" aria-hidden="true">▶</span> MOBILE LIDAR / REGISTRATION</span>
+          <span class="cover-index">01 — 10</span>
+        </a>
+        <div class="visual-caption"><span>SPATIAL QUESTIONS, PRACTICAL ANSWERS.</span><span>SCROLL TO EXPLORE ↓</span></div>
+      </div>
+    </section>
+
+    <section class="facts-strip" aria-label="Portfolio overview">
+      <div class="page-wrap facts-inner">
+        <p><strong>10</strong><span>projects documented</span></p>
+        <p><strong>3D</strong><span>city models & point clouds</span></p>
+        <p><strong>GIS</strong><span>data, platforms & maps</span></p>
+      </div>
+    </section>
+
+    <section class="work-section page-wrap" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">A selection / 2019—2026</p><h2 id="work-title">Projects, in context<span>.</span></h2></div>
+        <p class="section-intro">From 3D city models to cycling safety and satellite imagery. Academic and professional work are labelled clearly.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter projects">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span>10</span></button>
+        <button class="filter-button" type="button" data-filter="3d" aria-pressed="false">3D & LiDAR</button>
+        <button class="filter-button" type="button" data-filter="mobility" aria-pressed="false">Mobility</button>
+        <button class="filter-button" type="button" data-filter="earth" aria-pressed="false">Earth observation</button>
+        <button class="filter-button" type="button" data-filter="other" aria-pressed="false">Research & infrastructure</button>
+        <p class="filter-count" aria-live="polite">Showing 10 projects</p>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+        <article class="project-card project-feature" id="project-firefighting" data-category="3d">
+          <div class="project-image project-carousel" data-carousel aria-label="Firefighting ladder placement media">
+            <div class="carousel-slide" data-slide><video controls preload="metadata" playsinline><source src="cesium.mp4" type="video/mp4">Your browser does not support embedded video.</video></div>
+            <span class="image-tag">THESIS / FRAUNHOFER IIS + TUM</span>
+            <div class="carousel-controls" hidden><button type="button" data-previous aria-label="Previous media">‹</button><span data-counter></span><button type="button" data-next aria-label="Next media">›</button></div>
+          </div>
+          <div class="project-body"><div class="project-meta"><span>2025—2026</span><span>3D SPATIAL ANALYSIS</span></div>
+            <h3>3D analysis of firefighting ladder placement</h3>
+            <p>A decision-support workflow identifies candidate ladder positions that meet tactical, geometric and regulatory constraints in a 3D city model.</p>
+            <div class="project-result"><strong>50,516</strong><span>candidate cells evaluated<br>813 windows with a feasible position</span></div>
+            <p class="tool-line">Python · Shapely · CityGML LoD3 · PostgreSQL · Cesium</p>
+            <a class="project-link" href="abstract.pdf" target="_blank" rel="noreferrer">Read thesis abstract <span aria-hidden="true">↗</span></a>
+            <details class="project-details"><summary>Full description & responsibilities</summary>
+              <p>In dense urban areas, safe and quick positioning of firefighting turntable ladders (Drehleitern) is critical but often relies on expert judgement under pressure. This master’s thesis, conducted with Fraunhofer IIS and the TUM Chair of Geoinformatics, developed a decision-support system for automated turntable-ladder placement using 3D city models. The aim is to support fire services and planners in pre-incident planning by identifying positions that meet tactical, geometric and regulatory constraints.</p>
+              <p>The case study uses the LoD3 CityGML model of the TUM central campus and applies German standards (DIN EN 14043, DIN 14090 and DGUV) together with the HAUS rule: obstacles, distances, ground and safety.</p>
+              <ul><li>Loaded CityGML buildings and roads; extracted footprints, windows and façades, filtered drivable traffic areas and supported 3DCityDB and GeoJSON export.</li><li>Generated a regular candidate-position grid on drivable surfaces, assigned cell elevations from traffic geometry and used an STRtree for elevation lookup.</li><li>Implemented distance bands, reach and height limits, ladder-angle rules and 3D line-of-sight checks against façades, excluding the target window’s own façade.</li><li>Produced a cell-to-window reachability matrix and diagnostics for distance/angle reachability, line-of-sight blocking and blocking façades.</li><li>Evaluated 50,516 candidate cells and 1,291 windows at least 8 m high; 20,823 cells had at least one reachable window and 813 windows had at least one feasible vehicle position.</li><li>Integrated PostgreSQL/3DCityDB exports, spatial analysis, GeoJSON outputs and 2D/3D visualization in the 3DCityDB Web Map using Cesium.</li></ul>
+              <p class="detail-tools">Python · Shapely · pyproj · Jupyter · PostgreSQL · 3DCityDB · CityGML · GeoJSON · Cesium</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="mobility">
+          <div class="project-image project-carousel" data-carousel aria-label="Urban mobility analysis media"><div class="carousel-slide" data-slide><img src="urban_mobility.png" alt="Map showing Munich bicycle accidents and car overtaking distances"></div><div class="carousel-slide" data-slide hidden><img src="urban_mobility2.png" alt="Histogram of car overtaking distances recorded near bicycle accidents"></div><span class="image-tag">TUM / BIG GEOSPATIAL DATA</span><div class="carousel-controls" hidden><button type="button" data-previous aria-label="Previous media">‹</button><span data-counter></span><button type="button" data-next aria-label="Next media">›</button></div></div>
+          <div class="project-body"><div class="project-meta"><span>2024</span><span>URBAN MOBILITY</span></div><h3>Urban mobility analysis with MVG bike data</h3>
+            <p>Spatially compared bike-accident locations with measured car-overtaking distances in Munich to investigate cycling safety.</p>
+            <details class="project-details"><summary>Full description & responsibilities</summary>
+              <p>This TUM Big Geospatial Data Management project examined the relationship between bicycle accidents and car overtaking distances in Munich. The goal was to understand how cycling safety affects urban mobility and identify opportunities for safer streets.</p>
+              <ul><li>Analysed the German Accident Atlas, containing bike-related crash data across Germany, and Munich Open Data Portal measurements of car overtaking distances.</li><li>Performed a 50-metre spatial join to examine the relationship between passing distances and bicycle accidents.</li><li>Observed that accidents were most frequent where measured overtaking distance was below the legal minimum of 1.5 metres.</li><li>Recommended that local governments prioritize infrastructure improvements in identified high-risk areas.</li></ul>
+              <p class="detail-tools">German Accident Atlas · Munich Open Data Portal · Spatial analysis · 50 m spatial join</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="mobility">
+          <div class="project-image project-carousel" data-carousel aria-label="Munich Cycling Atlas media"><div class="carousel-slide" data-slide><img src="cycling_atlas.png" alt="Interactive Cycling Atlas map of Munich with route safety, comfort and popularity layers"></div><div class="carousel-slide" data-slide hidden><img src="cycling_atlas2.png" alt="Radar chart comparing Munich cycling network safety, comfort, coherence, directness and attractiveness against target values"></div><div class="carousel-slide" data-slide hidden><img src="cycling_atlas3.png" alt="Cycling Atlas legend explaining popularity, safety and comfort map symbology"></div><span class="image-tag">TUM / CARTOGRAPHY</span><div class="carousel-controls" hidden><button type="button" data-previous aria-label="Previous media">‹</button><span data-counter></span><button type="button" data-next aria-label="Next media">›</button></div></div>
+          <div class="project-body"><div class="project-meta"><span>2025</span><span>WEB CARTOGRAPHY</span></div><h3>Munich Cycling Atlas</h3>
+            <p>An interactive mapping portal that brings together bikeway safety, comfort and popularity indicators for Munich.</p>
+            <details class="project-details"><summary>Full description & responsibilities</summary>
+              <p>This TUM Cartography and Visual Analytics project created an interactive web-based map to support sustainable urban mobility and cycling in Munich. It assessed the city’s bikeway network for safety, comfort and accessibility.</p>
+              <ul><li>Analysed Munich’s cycling infrastructure using OpenStreetMap, Strava Metro and the German Accident Atlas.</li><li>Developed an interactive mapping portal that presents route safety, comfort and popularity.</li><li>Integrated multiple data layers into a route-planning resource intended to help cyclists assess routes and encourage use of existing infrastructure.</li></ul>
+              <p class="detail-tools">OpenStreetMap · Strava Metro · German Accident Atlas · Interactive web mapping</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="3d">
+          <div class="project-image project-carousel" data-carousel aria-label="Vehicle LiDAR co-registration media"><div class="carousel-slide" data-slide><img src="registration.png" alt="Vehicle LiDAR point cloud aligned to a semantic road-space model"></div><div class="carousel-slide" data-slide hidden><img src="registration2.png" alt="Point-to-point ICP registration result aligning vehicle LiDAR point clouds"></div><span class="image-tag">TUM / GEOINFORMATICS</span><div class="carousel-controls" hidden><button type="button" data-previous aria-label="Previous media">‹</button><span data-counter></span><button type="button" data-next aria-label="Next media">›</button></div></div>
+          <div class="project-body"><div class="project-meta"><span>2023</span><span>POINT-CLOUD REGISTRATION</span></div><h3>Vehicle LiDAR co-registration</h3>
+            <p>Developed an automated workflow to align mobile laser scans with semantic road-space models in 3D city models.</p>
+            <details class="project-details"><summary>Full description & responsibilities</summary>
+              <p>This TUM Geoinformatics project explored the alignment of vehicle point clouds (VPC) and semantic road-space models. It addressed challenges in matching mobile laser-scanning (MLS) data with dynamic 3D city models, including GNSS multipath effects in urban environments.</p>
+              <ul><li>Designed and implemented an automated co-registration workflow for vehicle point clouds and semantic road-space models.</li><li>Investigated point-to-point and point-to-plane registration approaches within a 3D mapping framework.</li><li>Used mobile laser-scanning data to evaluate registration strategies and alignment accuracy.</li></ul>
+              <p class="detail-tools">CloudCompare · FME (academic project) · Python · Open3D · PCL · CityGML</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="3d">
+          <div class="project-image project-carousel" data-carousel aria-label="ALS and MLS building reconstruction media">
+            <div class="carousel-slide" data-slide><img src="polyfit1.gif" alt="Animated PolyFit reconstruction of a building from laser-scanning data"></div>
+            <div class="carousel-slide" data-slide hidden><img src="polyfit2.png" alt="PolyFit 3D building model generated from fused point clouds"></div>
+            <div class="carousel-slide" data-slide hidden><img src="polyfit3.png" alt="Colour-coded point cloud of a reconstructed building"></div>
+            <span class="image-tag">TUM / PHOTOGRAMMETRY</span><div class="carousel-controls" hidden><button type="button" data-previous aria-label="Previous media">‹</button><span data-counter></span><button type="button" data-next aria-label="Next media">›</button></div>
+          </div>
+          <div class="project-body"><div class="project-meta"><span>2023</span><span>3D RECONSTRUCTION</span></div><h3>ALS + MLS building reconstruction</h3>
+            <p>Fused airborne and mobile laser-scanning point clouds, aligned them with ICP and reconstructed building geometry using PolyFit.</p>
+            <a class="project-link" href="https://gitlab.lrz.de/tum-pf/photogrammetry-and-remote-sensing-project-23/als-and-mls-fusing-aerial-and-terrestrial-point-clouds-for-3d-building-reconstruction" target="_blank" rel="noreferrer">Project repository <span aria-hidden="true">↗</span></a>
+            <details class="project-details"><summary>Full description & responsibilities</summary>
+              <p>This TUM Photogrammetry and Remote Sensing project combined airborne laser-scanning (ALS) and mobile laser-scanning (MLS) data to create 3D models of urban environments. It used PolyFit for building reconstruction and Iterative Closest Point (ICP) to address data misalignment.</p>
+              <ul><li>Implemented ICP point-to-point registration to align ALS and MLS point clouds.</li><li>Applied PolyFit to reconstruct individual buildings and urban areas from point clouds.</li><li>Investigated error sources including point distribution and surrounding objects in large-scale models.</li><li>Compared PolyFit outputs with existing LoD2 models for accuracy assessment.</li><li>Evaluated the method’s suitability for accurate 3D models in urban planning and disaster preparedness.</li></ul>
+              <p class="detail-tools">CloudCompare · PolyFit · Python · Open3D · PCL · ALS · MLS · ICP</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="other">
+          <div class="project-image project-carousel" data-carousel aria-label="Fibre rollout workshop map"><div class="carousel-slide" data-slide><img src="fiber_rollout.png" alt="Fibre-optic rollout prioritisation map developed for a workshop"></div><span class="image-tag">UNIVERSITY–INDUSTRY WORKSHOP</span><div class="carousel-controls" hidden><button type="button" data-previous aria-label="Previous media">‹</button><span data-counter></span><button type="button" data-next aria-label="Next media">›</button></div></div>
+          <div class="project-body"><div class="project-meta"><span>2023</span><span>TUM + ERNST & YOUNG</span></div><h3>Geodata-driven fibre rollout strategy</h3>
+            <p>Co-organized a university-industry workshop on using geospatial analysis to explore fibre-optic rollout priorities in Germany.</p>
+            <details class="project-details"><summary>Full description & responsibilities</summary>
+              <p>As part of a TUM–EY collaboration, the student team organized a professional workshop focused on geodata-driven strategies for fibre-optic network expansion. In the context of Germany’s FTTH and 5G infrastructure goals for 2030, the workshop used case studies and group work to explore telecommunications deployment.</p>
+              <ul><li>Developed the workshop concept with EY expert Johannes Rothert and prepared real-world case studies and interactive group work.</li><li>Facilitated analysis of fibre-coverage gaps, CAPEX, rollout priorities and geospatial strategies for the Munich district.</li><li>Helped plan content, coordinate the technical setup and support participants through the workshop.</li><li>Connected spatial data, business constraints and public-funding considerations in the learning activities.</li></ul>
+              <p class="detail-tools">Academic workshop · ArcGIS · Miro · Google Slides · Workshop planning and facilitation</p>
+              <p>This was a university-industry workshop, not professional fibre-network planning experience.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="earth">
+          <div class="project-image project-carousel" data-carousel aria-label="Istanbul Urban Atlas classification maps"><div class="carousel-slide" data-slide><img src="urban_atlas.png" alt="Istanbul Urban Atlas land-cover classification maps and legend"></div><span class="image-tag">BACHELOR’S THESIS / ITU</span><div class="carousel-controls" hidden><button type="button" data-previous aria-label="Previous media">‹</button><span data-counter></span><button type="button" data-next aria-label="Next media">›</button></div></div>
+          <div class="project-body"><div class="project-meta"><span>2021</span><span>REMOTE SENSING</span></div><h3>Istanbul Urban Atlas</h3>
+            <p>Compared urban land-use classification systems using 1.5 m SPOT-6 imagery, Support Vector Machine and Random Forest methods.</p>
+            <div class="project-result"><strong>5 / 10</strong><span>classes met Urban Atlas<br>accuracy standards</span></div>
+            <details class="project-details"><summary>Full description & responsibilities</summary>
+              <p>This bachelor’s thesis at Istanbul Technical University studied land-use classification in Istanbul by comparing CORINE and Urban Atlas classification systems. It used high-resolution SPOT-6 satellite imagery to examine urban land-cover mapping.</p>
+              <ul><li>Applied pixel-based Support Vector Machine and Random Forest classification to SPOT-6 imagery with 1.5 m resolution in Google Earth Engine.</li><li>Identified limits in classifying some urban areas where supplementary zoning and geographic data were unavailable.</li><li>Found that 5 of 10 classes met Urban Atlas accuracy standards.</li><li>Recommended object-based classification as a potential improvement over pixel-based approaches.</li></ul>
+              <p class="detail-tools">SPOT-6 · Google Earth Engine · JavaScript · Support Vector Machine · Random Forest</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="other">
+          <div class="project-image project-carousel" data-carousel aria-label="Twipy spatial analysis map"><div class="carousel-slide" data-slide><img src="twipy.png" alt="Map of geotagged tweets and COVID-19 case analysis across the United States"></div><span class="image-tag">ITU / SPATIAL DATA ANALYSIS</span><div class="carousel-controls" hidden><button type="button" data-previous aria-label="Previous media">‹</button><span data-counter></span><button type="button" data-next aria-label="Next media">›</button></div></div>
+          <div class="project-body"><div class="project-meta"><span>2021</span><span>GEO-SOCIAL DATA</span></div><h3>Twipy</h3>
+            <p>Investigated the relationship between location-tagged COVID-19 tweets and reported cases across U.S. states.</p>
+            <details class="project-details"><summary>Full description & responsibilities</summary>
+              <p>This Istanbul Technical University project explored the role of social media data in disaster response and monitoring during the COVID-19 pandemic.</p>
+              <ul><li>Collected and analysed COVID-19-related tweets with location tags.</li><li>Compared tweet volume with COVID-19 case numbers across U.S. states.</li><li>Calculated indices to quantify the relationship between social-media activity and pandemic data using GIS techniques.</li></ul>
+              <p class="detail-tools">Twitter API · QGIS · PostgreSQL · GIS analysis</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="earth">
+          <div class="project-image project-carousel" data-carousel aria-label="Inland water detection in Google Earth Engine"><div class="carousel-slide" data-slide><img src="tubitak.png" alt="Google Earth Engine view showing satellite imagery and detected inland water bodies"></div><span class="image-tag">TÜBİTAK / REMOTE SENSING INTERN</span><div class="carousel-controls" hidden><button type="button" data-previous aria-label="Previous media">‹</button><span data-counter></span><button type="button" data-next aria-label="Next media">›</button></div></div>
+          <div class="project-body"><div class="project-meta"><span>2020</span><span>EARTH OBSERVATION</span></div><h3>Automatic inland water detection</h3>
+            <p>Developed a cloud-based Google Earth Engine workflow to detect inland water using satellite imagery and Otsu thresholding.</p>
+            <details class="project-details"><summary>Full description & responsibilities</summary>
+              <p>During a remote-sensing internship at the TÜBİTAK Space Technologies Research Institute, I worked on automating inland-water detection with MODIS data from Sentinel imagery, as described in the project notes.</p>
+              <ul><li>Implemented Otsu thresholding to determine a regional threshold and classify water and non-water areas.</li><li>Ran the workflow in Google Earth Engine without downloading source imagery.</li><li>Automated the detection process with the aim of applying the method globally.</li></ul>
+              <p class="detail-tools">Google Earth Engine · JavaScript · Satellite imagery · Otsu thresholding</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project-card project-private" data-category="3d">
+          <div class="private-media" aria-label="Project photography is withheld for privacy"><span>MEDIA WITHHELD</span><strong>Project photography is not shareable</strong></div>
+          <div class="project-body"><div class="project-meta"><span>2019</span><span>MIMPA ENGINEERING</span></div><h3>Istanbul Governorate building project</h3>
+            <p>Produced 3D models, point clouds and cross-sections of excavation discoveries to support restoration planning.</p>
+            <details class="project-details"><summary>Full description & responsibilities</summary>
+              <p>Contributed to restoration work on a local government building in Istanbul by documenting and modelling historical ruins found during excavations. Project photographs and further details cannot be shared for privacy reasons.</p>
+              <ul><li>Produced 3D models, point clouds and simulations of the excavation site and ongoing construction using Agisoft software.</li><li>Used terrestrial and aerial photogrammetry to capture and model the structure revealed after excavation.</li><li>Created cross-sections and visual representations of selected areas for restoration planning.</li></ul>
+              <p class="detail-tools">Agisoft · Point clouds · 3D modelling · Aerial and terrestrial photogrammetry</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience-section page-wrap" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><div><p class="eyebrow">Professional background</p><h2 id="experience-title">Work in practice<span>.</span></h2></div><p class="section-intro">Alongside the academic projects, I work on production geospatial services and research data workflows.</p></div>
+      <div class="experience-grid">
+        <article><span>06/2026—PRESENT / MUNICH</span><h3>Application Engineer · Octave</h3><p>Configure and maintain approximately 250 GeoServer WFS, WMS and WMTS layers; manage access for approximately 40 users across 15 groups; prepare large vector, raster and 3D datasets for publication.</p><p class="experience-highlight">Automated data workflows; PostgreSQL · Python · Azure · AWS</p></article>
+        <article><span>09/2024—04/2025 / MUNICH</span><h3>Working Student · Siemens</h3><p>Performed geolocation quality assurance with Python and the Google Maps API, and developed interactive map dashboards for corporate environmental data analytics.</p><p class="experience-highlight">Python · Power BI · Power Apps</p></article>
+        <article><span>10/2023—09/2024 / MUNICH</span><h3>Working Student · Helmholtz Munich</h3><p>Analysed and visualized environmental and spatial data, investigated relationships with participant data and performed dataset quality checks.</p><p class="experience-highlight">R · Python · Environmental data</p></article>
+      </div>
+    </section>
+
+    <section class="about-section page-wrap" id="about" aria-labelledby="about-title">
+      <div class="about-index"><span>PROFILE / 01</span><span>BASED IN MUNICH</span></div>
+      <div class="about-copy">
+        <p class="eyebrow">A little about me</p>
+        <h2 id="about-title">Spatial thinking,<br>grounded in <em>practice.</em></h2>
+        <p>Geospatial Engineer with an M.Sc. in Geodesy and Geoinformation and practical experience in Python-based data processing, GIS, PostgreSQL, LiDAR and 2D/3D geospatial applications. Analytical and solution-oriented, collaborative, and motivated to keep expanding my knowledge through real-world geospatial solutions.</p>
+      </div>
+      <div class="about-facts">
+        <div><span>EDUCATION</span><strong>M.Sc. Geodesy & Geoinformation</strong><small>Technical University of Munich · 2026</small></div>
+        <div><span>PROFESSIONAL ROLE</span><strong>Application Engineer · Octave</strong><small>Geospatial cloud platform · Munich</small></div>
+        <div><span>FOCUS</span><strong>GIS platforms / Remote sensing / 3D</strong><small>Python · SQL · GeoServer · PostgreSQL</small></div>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contact">
+      <div class="page-wrap contact-inner"><p class="eyebrow">Have a spatial problem?</p><h2>Let’s map a way forward<span>.</span></h2><p>Based in Munich, open to geospatial projects and technical collaboration.</p><div class="contact-links"><a href="mailto:simsiryusuf@hotmail.com">simsiryusuf@hotmail.com <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/yusuf-simsir/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div></div>
+      <span class="contact-coordinate" aria-hidden="true">48°08' N<br>11°34' E</span>
+    </section>
+  </main>
+
+  <footer class="site-footer page-wrap"><a class="wordmark" href="#top">Yusuf Şimşir<span>.</span></a><p>Geospatial portfolio</p><a href="#top">Back to top ↑</a><span>© 2026</span></footer>
+</body>
+</html>
